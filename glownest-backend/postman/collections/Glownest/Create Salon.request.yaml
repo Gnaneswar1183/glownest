@@ -1,0 +1,29 @@
+$kind: http-request
+url: http://localhost:8080/api/v1/vendor/salons
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"Looks Studio\",\r
+
+    \    \"description\": \"Premium unisex salon in Hyderabad\",\r
+
+    \    \"address\": \"Madhapur, Hyderabad\",\r
+
+    \    \"city\": \"Hyderabad\",\r
+
+    \    \"phone\": \"9876543210\",\r
+
+    \    \"category\": \"UNISEX\",\r
+
+    \    \"openingTime\": \"09:00:00\",\r
+
+    \    \"closingTime\": \"21:00:00\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJjaGlyYW5qZWV2aUBnbWFpbC5jb20iLCJyb2xlIjoiVkVORE9SIiwiaWF0IjoxNzk0OTk3Nzc3LCJleHAiOjE3OTUwODQxNzd9.Ao2exkoHPyyhFhX3HZ-x42kS3lnxn3lAm_cAW95vB10
+order: 6000

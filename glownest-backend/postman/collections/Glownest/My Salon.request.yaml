@@ -1,0 +1,8 @@
+$kind: http-request
+url: http://localhost:8080/api/v1/vendor/salons/my-salon
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: ""
+order: 7000

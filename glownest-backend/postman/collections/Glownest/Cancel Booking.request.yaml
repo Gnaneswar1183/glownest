@@ -1,0 +1,8 @@
+$kind: http-request
+url: http://localhost:8080/api/v1/customer/bookings/3/cancel
+method: PATCH
+auth:
+  type: bearer
+  credentials:
+    token: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJyYW1jaGFyYW5AZ21haWwuY29tIiwicm9sZSI6IkNVU1RPTUVSIiwiaWF0IjoxNzk1MDg4MjQ1LCJleHAiOjE3OTUxNzQ2NDV9.QCPLg7MZzFKWMAfSIy3nALWvxEYcdXxDNGbY6bTkMoc
+order: 21000

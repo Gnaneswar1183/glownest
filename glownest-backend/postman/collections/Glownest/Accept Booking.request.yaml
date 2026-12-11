@@ -1,0 +1,8 @@
+$kind: http-request
+url: http://localhost:8080/api/v1/vendor/bookings/3/accept
+method: PATCH
+auth:
+  type: bearer
+  credentials:
+    token: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJjaGlyYW5qZWV2aUBnbWFpbC5jb20iLCJyb2xlIjoiVkVORE9SIiwiaWF0IjoxNzk1MTUwNTQ2LCJleHAiOjE3OTUyMzY5NDZ9.M5qVv0r0I9IS5CmpVoPbikC_bWF_Tmhg6h5wxuarAI4
+order: 19000

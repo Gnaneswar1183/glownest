@@ -1,0 +1,8 @@
+$kind: http-request
+url: http://localhost:8080/api/v1/vendor/services
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJjaGlyYW5qZWV2aUBnbWFpbC5jb20iLCJyb2xlIjoiVkVORE9SIiwiaWF0IjoxNzk1MDAyMzI3LCJleHAiOjE3OTUwODg3Mjd9.Kfn_PGhp04Rcttx3UzzsVbxNiAElk8nDCtpbpsjv3Gs
+order: 10000

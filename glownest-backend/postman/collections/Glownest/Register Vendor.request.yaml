@@ -1,0 +1,17 @@
+$kind: http-request
+url: http://localhost:8080/api/v1/auth/register/vendor
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"fullName\": \"Mega Star\",\r
+
+    \    \"email\": \"chiranjeevi@gmail.com\",\r
+
+    \    \"password\": \"chiru@123\",\r
+
+    \    \"role\": \"VENDOR\"\r
+
+    }"
+order: 1000

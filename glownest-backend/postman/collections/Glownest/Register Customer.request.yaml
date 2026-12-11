@@ -1,0 +1,17 @@
+$kind: http-request
+url: http://localhost:8080/api/v1/auth/register/customer
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"fullName\": \"Ram Charan\",\r
+
+    \    \"email\": \"ramcharan@gmail.com\",\r
+
+    \    \"password\": \"ramcharan@123\",\r
+
+    \    \"role\": \"VENDOR\"\r
+
+    }"
+order: 4000

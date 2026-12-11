@@ -1,0 +1,190 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #173d32;
+  background: #fffdf8;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --glow-forest: #173d32;
+  --glow-forest-deep: #102e26;
+  --glow-sage: #f0f5ec;
+  --glow-ivory: #fffdf8;
+  --glow-gold: #c49b58;
+  --glow-muted: #68766d;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--glow-ivory);
+  color: var(--glow-forest);
+}
+body, button, input, textarea, select { font-family: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; }
+a { text-decoration: none; }
+::selection { background: #d9e9d5; color: #173d32; }
+
+input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+select,
+textarea {
+  border-radius: 0.85rem;
+  border-color: #dce6dc;
+  background-color: #fffefa;
+  transition: border-color .2s ease, box-shadow .2s ease, background-color .2s ease;
+}
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: #5b8b70 !important;
+  box-shadow: 0 0 0 4px rgb(91 139 112 / 13%);
+}
+button:focus-visible, a:focus-visible {
+  outline: 3px solid rgb(196 155 88 / 65%);
+  outline-offset: 3px;
+}
+img { max-width: 100%; }
+hr { border-color: #e8eee6; }
+
+.glow-page-title {
+  font-family: Georgia, "Times New Roman", serif;
+  letter-spacing: -.035em;
+}
+.glow-surface {
+  border: 1px solid #e8eee6;
+  border-radius: 1.35rem;
+  background: #fffefa;
+  box-shadow: 0 12px 35px rgb(23 61 50 / 5%);
+}
+.glow-eyebrow {
+  color: #66866e;
+  font-size: .72rem;
+  font-weight: 800;
+  letter-spacing: .19em;
+  text-transform: uppercase;
+}
+.glow-soft-pattern {
+  background-image: radial-gradient(#9bb69b 1px, transparent 1px);
+  background-size: 19px 19px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .glow-enter { animation: glow-enter .55s ease both; }
+  @keyframes glow-enter {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+/* Viewport and scrollbar behavior */
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* legacy Edge */
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
+#root::-webkit-scrollbar,
+*::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+  display: none; /* Chrome, Safari and Edge */
+}
+
+/* Keep layouts responsive when browser zoom changes the CSS viewport. */
+*,
+*::before,
+*::after {
+  min-width: 0;
+}
+
+img,
+svg,
+video,
+canvas {
+  max-width: 100%;
+}
+
+/* Tables and wide data sections must not create horizontal page scrolling. */
+table {
+  max-width: 100%;
+}
+
+/* ---- Auth pages backdrop (login and register) ---- */
+.glow-auth-backdrop {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(1100px 620px at 10% -12%, #1f5646 0%, transparent 62%),
+    radial-gradient(900px 560px at 94% 4%, #24604c 0%, transparent 58%),
+    radial-gradient(900px 700px at 48% 118%, #0c2821 0%, transparent 66%),
+    linear-gradient(158deg, #163f33 0%, #0f2e25 46%, #0a231c 100%);
+}
+
+.glow-auth-orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(80px);
+  animation: glow-auth-drift 26s ease-in-out infinite alternate;
+}
+
+.glow-auth-dots {
+  background-image: radial-gradient(rgb(217 233 213 / 22%) 1px, transparent 1px);
+  background-size: 22px 22px;
+  -webkit-mask-image: radial-gradient(circle at 50% 50%, transparent 8%, #000 78%);
+  mask-image: radial-gradient(circle at 50% 50%, transparent 8%, #000 78%);
+  opacity: .55;
+}
+
+.glow-auth-beam {
+  background: linear-gradient(
+    115deg,
+    transparent 34%,
+    rgb(233 214 168 / 9%) 46%,
+    rgb(233 214 168 / 2%) 54%,
+    transparent 64%
+  );
+  animation: glow-auth-sweep 18s ease-in-out infinite;
+}
+
+.glow-auth-twinkle {
+  animation: glow-auth-twinkle 5.5s ease-in-out infinite;
+}
+
+@keyframes glow-auth-drift {
+  from { transform: translate3d(0, 0, 0) scale(1); }
+  to { transform: translate3d(3.5rem, 2.5rem, 0) scale(1.14); }
+}
+
+@keyframes glow-auth-sweep {
+  0%, 100% { transform: translateX(-28%); opacity: .5; }
+  50% { transform: translateX(28%); opacity: 1; }
+}
+
+@keyframes glow-auth-twinkle {
+  0%, 100% { opacity: .18; transform: scale(.86) rotate(0deg); }
+  50% { opacity: .8; transform: scale(1.1) rotate(18deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glow-auth-orb,
+  .glow-auth-beam,
+  .glow-auth-twinkle {
+    animation: none;
+  }
+  .glow-auth-twinkle { opacity: .45; }
+}
